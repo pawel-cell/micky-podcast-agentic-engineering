@@ -1,20 +1,23 @@
-# Micky Podcast — Agentic Engineering Workflow Bundle
+# Micky Podcast — Agentic Engineering Skills
 
 Resources from David Ondrej's interview with Micky / Michael Shimeles about serious AI building and agentic engineering.
 
-## Deliverables
+These are packaged as real `SKILL.md` files, not loose prompts.
 
-1. [Agentic Engineering Cheat Sheet](agentic-engineering-cheat-sheet.md)  
-   The full workflow in one simple checklist: harness, context, structure, review loop, launch, and security.
+## Skills
 
-2. [Michael Shimeles' Skills Repo](https://github.com/michaelshimeles/skills/tree/main)  
-   Michael's public skills collection from the interview.
+1. [Agentic Engineering Workflow](skills/agentic-engineering-workflow/SKILL.md)  
+   The full workflow: harness, context, structure, review loop, launch, and security.
 
-3. [Skill: Give the Agent Source Code as Context](source-code-context-skill.md)  
-   How to stop guessing from docs and let the agent reference the actual package/repo code.
+2. [Source Code as Agent Context](skills/source-code-context/SKILL.md)  
+   How to stop guessing from docs and make the agent reference actual package/repo code.
 
-4. [Skill: Clean Code Structure After Every Feature](code-structure-skill.md)  
-   A copy-pasteable prompt for refactoring repeated logic into reusable service-layer modules.
+3. [Code Structure Cleanup](skills/code-structure-cleanup/SKILL.md)  
+   Refactor repeated mechanics into reusable service-layer modules after a feature works.
 
-5. [Skill: Grep Loop Review Workflow](grep-loop-review-skill.md)  
-   The PR review loop pattern: small PR, AI review, fix feedback, repeat until merge-ready.
+4. [Grep Loop Review Workflow](skills/grep-loop-review-workflow/SKILL.md)  
+   Small PR, AI/human review, fix feedback, run tests, repeat until merge-ready.
+
+## External Resource
+
+- [Michael Shimeles' public skills repo](https://github.com/michaelshimeles/skills/tree/main)
